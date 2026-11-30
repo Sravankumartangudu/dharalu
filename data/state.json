@@ -1,6 +1,6 @@
 {
   "gold": {
-    "move_alert_for": "2026-11-27",
+    "move_alert_for": "2026-11-29",
     "signal": "SELL",
     "weekly": [
       2026,
@@ -27,13 +27,13 @@
         "key": "WAIT"
       }
     },
-    "wheat_busy_at": "2026-11-29T22:49:57+00:00",
+    "wheat_busy_at": "2026-11-29T23:52:21+00:00",
     "wheat_full_at": "2026-11-29T21:58:44+00:00",
     "wheat_try_at": "2026-11-29T21:56:28+00:00",
     "wheat_turn": 3
   },
   "silver": {
-    "move_alert_for": "2026-11-27",
+    "move_alert_for": "2026-11-29",
     "signal": "WAIT",
     "weekly": [
       2026,
