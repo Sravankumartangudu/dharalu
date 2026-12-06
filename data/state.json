@@ -4,7 +4,7 @@
     "signal": "STRONG_SELL",
     "weekly": [
       2026,
-      49
+      50
     ]
   },
   "platinum": {
@@ -12,7 +12,7 @@
     "signal": "BUY",
     "weekly": [
       2026,
-      49
+      50
     ]
   },
   "run": {
@@ -27,17 +27,17 @@
         "key": "WAIT"
       }
     },
-    "wheat_busy_at": "2026-12-06T17:54:18+00:00",
+    "wheat_busy_at": "2026-12-06T18:51:13+00:00",
     "wheat_full_at": "2026-12-06T15:50:09+00:00",
     "wheat_try_at": "2026-12-06T15:47:38+00:00",
-    "wheat_turn": 2
+    "wheat_turn": 1
   },
   "silver": {
     "move_alert_for": "2026-12-03",
     "signal": "WAIT",
     "weekly": [
       2026,
-      49
+      50
     ]
   },
   "wheat": {
