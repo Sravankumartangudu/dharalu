@@ -30,7 +30,7 @@
     "wheat_busy_at": "2026-12-06T22:41:35+00:00",
     "wheat_full_at": "2026-12-06T21:55:28+00:00",
     "wheat_try_at": "2026-12-06T21:53:07+00:00",
-    "wheat_turn": 3
+    "wheat_turn": 1
   },
   "silver": {
     "move_alert_for": "2026-12-03",
