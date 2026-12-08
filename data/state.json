@@ -31,10 +31,10 @@
         "pending": "BUY"
       }
     },
-    "wheat_busy_at": "2026-12-07T11:43:40+00:00",
+    "wheat_busy_at": "2026-12-07T17:53:27+00:00",
     "wheat_full_at": "2026-12-07T04:24:58+00:00",
-    "wheat_try_at": "2026-12-08T03:26:27+00:00",
-    "wheat_turn": 3
+    "wheat_try_at": "2026-12-07T18:27:14+00:00",
+    "wheat_turn": 2
   },
   "silver": {
     "move_alert_for": "2026-12-06",
