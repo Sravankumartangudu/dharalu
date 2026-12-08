@@ -25123,7 +25123,7 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-04,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,2470.0,3540.0,2797.0
 2026-12-04,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,FAQ,2291.0,2851.0,2700.0
 2026-12-04,Rajasthan,Kota,Kota APMC,Local,Local,2900.0,2900.0,2900.0
-2026-12-05,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,2027.0,3389.0,2725.0
+2026-12-05,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,2027.0,3389.0,2787.0
 2026-12-05,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,FAQ,2420.0,2950.0,2725.0
 2026-12-06,Gujarat,Banaskanth,Amirgadh APMC,147 Average,FAQ,2500.0,2715.0,2715.0
 2026-12-06,Madhya Pradesh,Alirajpur,Alirajpur APMC,Wheat,FAQ,2700.0,2700.0,2700.0
@@ -25225,5 +25225,10 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-06,West Bengal,Bankura,Bishnupur(Bankura) APMC,Sonalika,FAQ,2585.0,2700.0,2600.0
 2026-12-06,West Bengal,Murshidabad,Jangipur APMC,Deshi,FAQ,2650.0,2750.0,2700.0
 2026-12-06,West Bengal,Murshidabad,Kasimbazar APMC,Sonalika,FAQ,2600.0,2700.0,2650.0
+2026-12-07,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,2152.0,3541.0,2801.0
+2026-12-07,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,FAQ,2300.0,2830.0,2668.0
+2026-12-07,Rajasthan,Kota,Kota APMC,Local,Local,2950.0,2950.0,2950.0
 2026-12-07,West Bengal,Paschim Bardhaman,Asansol APMC,Kalyan,FAQ,2650.0,2850.0,2765.0
 2026-12-07,West Bengal,Paschim Bardhaman,Durgapur APMC,Kalyan,FAQ,2625.0,2865.0,2700.0
+2026-12-08,Madhya Pradesh,Jabalpur,Sehora APMC,Mill Quality,FAQ,2600.0,2600.0,2600.0
+2026-12-08,Madhya Pradesh,Sidhi,Sidhi APMC,Mill Quality,Non-FAQ,2415.0,2445.0,2445.0

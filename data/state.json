@@ -1,7 +1,7 @@
 {
   "gold": {
     "move_alert_for": "2026-12-06",
-    "signal": "STRONG_SELL",
+    "signal": "SELL",
     "weekly": [
       2026,
       50
@@ -18,27 +18,23 @@
   "run": {
     "shown": {
       "gold": {
-        "key": "STRONG_SELL",
-        "n": 1,
-        "pending": "SELL"
+        "key": "SELL"
       },
       "platinum": {
         "key": "BUY"
       },
       "silver": {
-        "key": "WAIT",
-        "n": 1,
-        "pending": "BUY"
+        "key": "BUY"
       }
     },
     "wheat_busy_at": "2026-12-07T17:53:27+00:00",
-    "wheat_full_at": "2026-12-07T04:24:58+00:00",
-    "wheat_try_at": "2026-12-07T18:27:14+00:00",
-    "wheat_turn": 2
+    "wheat_full_at": "2026-12-08T04:10:48+00:00",
+    "wheat_try_at": "2026-12-08T04:10:47+00:00",
+    "wheat_turn": 3
   },
   "silver": {
     "move_alert_for": "2026-12-06",
-    "signal": "WAIT",
+    "signal": "BUY",
     "weekly": [
       2026,
       50
