@@ -8,7 +8,7 @@
     ]
   },
   "platinum": {
-    "move_alert_for": "2026-12-09",
+    "move_alert_for": "2026-12-10",
     "signal": "BUY",
     "weekly": [
       2026,
@@ -30,7 +30,7 @@
     "wheat_busy_at": "2026-12-10T14:32:56+00:00",
     "wheat_full_at": "2026-12-10T16:00:11+00:00",
     "wheat_try_at": "2026-12-10T15:58:56+00:00",
-    "wheat_turn": 3
+    "wheat_turn": 2
   },
   "silver": {
     "move_alert_for": "2026-12-09",
