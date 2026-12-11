@@ -25801,3 +25801,6 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-10,West Bengal,Nadia,Karimpur APMC,Other,Grade Range-1,2500.0,2700.0,2600.0
 2026-12-10,West Bengal,Bankura,Khatra APMC,Sonalika,FAQ,2585.0,2750.0,2700.0
 2026-12-10,West Bengal,Birbhum,Rampurhat APMC,Other,FAQ,2780.0,2820.0,2800.0
+2026-12-11,Madhya Pradesh,Rewa,Baikunthpur APMC,Mill Quality,Non-FAQ,2600.0,2605.0,2600.0
+2026-12-11,Madhya Pradesh,Dhar,Manawar APMC,Wheat,Non-FAQ,2900.0,3100.0,3100.0
+2026-12-11,Madhya Pradesh,Ujjain,Ujjain APMC,Local,FAQ,3100.0,3100.0,3100.0
