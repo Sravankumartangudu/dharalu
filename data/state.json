@@ -24,12 +24,14 @@
         "key": "BUY"
       },
       "silver": {
-        "key": "BUY"
+        "key": "BUY",
+        "n": 1,
+        "pending": "WAIT"
       }
     },
     "wheat_busy_at": "2026-12-17T09:31:38+00:00",
-    "wheat_full_at": "2026-12-17T08:39:39+00:00",
-    "wheat_try_at": "2026-12-17T08:37:01+00:00",
+    "wheat_full_at": "2026-12-17T13:59:42+00:00",
+    "wheat_try_at": "2026-12-17T13:57:32+00:00",
     "wheat_turn": 3
   },
   "silver": {
