@@ -24,17 +24,17 @@
         "key": "BUY"
       },
       "silver": {
-        "key": "BUY"
+        "key": "STRONG_BUY"
       }
     },
     "wheat_busy_at": "2026-12-21T04:34:59+00:00",
     "wheat_full_at": "2026-12-21T05:20:31+00:00",
     "wheat_try_at": "2026-12-21T05:19:41+00:00",
-    "wheat_turn": 2
+    "wheat_turn": 1
   },
   "silver": {
     "move_alert_for": "2026-12-17",
-    "signal": "BUY",
+    "signal": "STRONG_BUY",
     "weekly": [
       2026,
       52
