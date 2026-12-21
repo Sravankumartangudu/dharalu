@@ -26178,7 +26178,7 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-14,Madhya Pradesh,Sehore,Ichhawar APMC,Wheat,FAQ,2970.0,2970.0,2970.0
 2026-12-14,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,2502.0,3950.0,2870.0
 2026-12-14,Madhya Pradesh,Narmadapuram,Itarsi APMC,Wheat,FAQ,2540.0,2846.0,2782.0
-2026-12-14,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,FAQ,2300.0,2861.0,2675.0
+2026-12-14,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,FAQ,2300.0,2865.0,2721.0
 2026-12-14,Madhya Pradesh,Ratlam,Jaora APMC,Wheat,FAQ,2480.0,3450.0,3021.0
 2026-12-14,Madhya Pradesh,Shajapur,Kalapipal APMC,Wheat,FAQ,2490.0,3000.0,2891.0
 2026-12-14,Madhya Pradesh,Dewas,Kannod APMC,Wheat,FAQ,2736.0,2880.0,2736.0
@@ -27739,3 +27739,34 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-20,Uttar Pradesh,Bulandshahar,Siyana APMC,Dara,FAQ,2750.0,2750.0,2750.0
 2026-12-20,Uttarakhand,Haridwar,Lakshar APMC,Other,Local,2585.0,2600.0,2590.0
 2026-12-20,West Bengal,Bankura,Bishnupur(Bankura) APMC,Sonalika,FAQ,2585.0,2800.0,2700.0
+2026-12-21,Gujarat,Rajkot,Dhoraji APMC,Lokwan Gujrat,Non-FAQ,2565.0,2875.0,2710.0
+2026-12-21,Gujarat,Jamnagar,Kalawad APMC,Other,Local,2300.0,2980.0,2650.0
+2026-12-21,Madhya Pradesh,Raisen,Bareli APMC,Mill Quality,FAQ,2600.0,2600.0,2600.0
+2026-12-21,Madhya Pradesh,Chhatarpur,Bijawar APMC,Mill Quality,FAQ,2500.0,2500.0,2500.0
+2026-12-21,Madhya Pradesh,Dindori,Dindori APMC,Mill Quality,Non-FAQ,2550.0,2550.0,2550.0
+2026-12-21,Madhya Pradesh,Bhind,Gohad APMC,Mill Quality,Non-FAQ,2610.0,2610.0,2610.0
+2026-12-21,Madhya Pradesh,Dhar,Manawar APMC,Wheat,Non-FAQ,3100.0,3150.0,3150.0
+2026-12-21,Madhya Pradesh,Jhabua,Petlawad APMC,Wheat,FAQ,2600.0,2600.0,2600.0
+2026-12-21,Uttar Pradesh,Auraiya,Achalda APMC,Dara,FAQ,2700.0,2700.0,2700.0
+2026-12-21,Uttar Pradesh,Ambedkarnagar,Akbarpur APMC,Dara,FAQ,2700.0,2700.0,2700.0
+2026-12-21,Uttar Pradesh,Azamgarh,Azamgarh APMC,Dara Mill Quality,FAQ,2585.0,2885.0,2772.5
+2026-12-21,Uttar Pradesh,Azamgarh,Azamgarh APMC,Local,FAQ,2585.0,2585.0,2585.0
+2026-12-21,Uttar Pradesh,Badaun,Babrala APMC,Dara,Local,2580.0,2600.0,2590.0
+2026-12-21,Uttar Pradesh,Baghpat,Baraut APMC,Local,FAQ,2700.0,2700.0,2700.0
+2026-12-21,Uttar Pradesh,Kanpur,Baripaal APMC,Dara,FAQ,2650.0,2650.0,2650.0
+2026-12-21,Uttar Pradesh,Basti,Basti APMC,Dara,FAQ,2500.0,2500.0,2500.0
+2026-12-21,Uttar Pradesh,Hardoi,Hardoi APMC,Dara,FAQ,2500.0,2500.0,2500.0
+2026-12-21,Uttar Pradesh,Shahjahanpur,Jalalabad APMC,Other,FAQ,2800.0,2800.0,2800.0
+2026-12-21,Uttar Pradesh,Raebarelli,Jayas APMC,Dara,FAQ,2700.0,2720.0,2710.0
+2026-12-21,Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Dara,FAQ,2700.0,2700.0,2700.0
+2026-12-21,Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Dara,FAQ,2610.0,2610.0,2610.0
+2026-12-21,Uttar Pradesh,Chitrakut,Mau(Chitrakut) APMC,Other,FAQ,2600.0,2600.0,2600.0
+2026-12-21,Uttar Pradesh,Hamirpur,Maudaha APMC,Deshi,FAQ,2600.0,2600.0,2600.0
+2026-12-21,Uttar Pradesh,Maharajganj,Partaval APMC,Other,FAQ,2400.0,2400.0,2400.0
+2026-12-21,Uttar Pradesh,Kanpur Dehat,Pukharayan APMC,Dara,FAQ,2900.0,3000.0,2946.88
+2026-12-21,Uttar Pradesh,Sambhal,Sambhal APMC,Dara,FAQ,2750.0,2750.0,2750.0
+2026-12-21,Uttar Pradesh,Gorakhpur,Sehjanwa APMC,Dara,FAQ,2400.0,2400.0,2400.0
+2026-12-21,Uttar Pradesh,Jaunpur,Shahganj APMC,Dara,FAQ,2800.0,2810.0,2806.5
+2026-12-21,Uttar Pradesh,Amethi,Sultanpur APMC,Dara,FAQ,2600.0,2600.0,2600.0
+2026-12-21,West Bengal,Paschim Bardhaman,Asansol APMC,Kalyan,FAQ,2630.0,2850.0,2765.0
+2026-12-21,West Bengal,Paschim Bardhaman,Durgapur APMC,Kalyan,FAQ,2630.0,2850.0,2700.0
