@@ -1,7 +1,7 @@
 {
   "gold": {
     "move_alert_for": "2026-12-17",
-    "signal": "BUY",
+    "signal": "WAIT",
     "weekly": [
       2026,
       52
@@ -18,9 +18,7 @@
   "run": {
     "shown": {
       "gold": {
-        "key": "BUY",
-        "n": 1,
-        "pending": "WAIT"
+        "key": "WAIT"
       },
       "platinum": {
         "key": "BUY"
