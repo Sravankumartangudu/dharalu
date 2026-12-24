@@ -27980,7 +27980,7 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-22,Madhya Pradesh,Chhatarpur,Harpalpur APMC,Wheat,FAQ,2600.0,2740.0,2740.0
 2026-12-22,Madhya Pradesh,Khandwa,Harsood APMC,Wheat,FAQ,1901.0,2778.0,2760.0
 2026-12-22,Madhya Pradesh,Sehore,Ichhawar APMC,Wheat,FAQ,2600.0,4401.0,3300.0
-2026-12-22,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,1588.0,3456.0,3150.0
+2026-12-22,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,1588.0,3456.0,2700.0
 2026-12-22,Madhya Pradesh,Narmadapuram,Itarsi APMC,Mill Quality,FAQ,2551.0,2726.0,2726.0
 2026-12-22,Madhya Pradesh,Narmadapuram,Itarsi APMC,Wheat,FAQ,2575.0,2801.0,2750.0
 2026-12-22,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,FAQ,2390.0,2962.0,2641.0
@@ -28216,7 +28216,7 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-22,Rajasthan,Jhalawar,Khanpur APMC,Other,FAQ,2400.0,3030.0,2801.0
 2026-12-22,Rajasthan,Kota,Khatauli APMC,Wheat,Local,2718.0,2731.0,2725.0
 2026-12-22,Rajasthan,Alwar,Kherli APMC,Other,Non-FAQ,2640.0,2700.0,2670.0
-2026-12-22,Rajasthan,Kota,Kota APMC,Local,Local,2850.0,2850.0,2850.0
+2026-12-22,Rajasthan,Kota,Kota APMC,Local,Local,2800.0,2850.0,2825.99
 2026-12-22,Rajasthan,Ganganagar,Lalgarh Jatan - Sri Ganganagar Grain APMC,Other,Local,2650.0,2650.0,2650.0
 2026-12-22,Rajasthan,Dausa,Mandawar APMC,Other,FAQ,2676.0,2750.0,2700.0
 2026-12-22,Rajasthan,Jhalawar,Manohararthana APMC,Wheat,Non-FAQ,2715.0,2800.0,2757.0
@@ -28648,3 +28648,4 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-23,West Bengal,Bankura,Bishnupur(Bankura) APMC,Sonalika,FAQ,2585.0,2800.0,2700.0
 2026-12-23,West Bengal,Nadia,Karimpur APMC,Other,Grade Range-1,2700.0,2800.0,2750.0
 2026-12-23,West Bengal,Bankura,Khatra APMC,Sonalika,FAQ,2585.0,2750.0,2700.0
+2026-12-24,Madhya Pradesh,Maihar,Amarpatan APMC,Mill Quality,FAQ,2558.0,2565.0,2565.0
