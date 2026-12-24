@@ -18,7 +18,9 @@
   "run": {
     "shown": {
       "gold": {
-        "key": "SELL"
+        "key": "SELL",
+        "n": 1,
+        "pending": "WAIT"
       },
       "platinum": {
         "key": "BUY"
@@ -29,7 +31,7 @@
     },
     "wheat_busy_at": "2026-12-24T08:11:03+00:00",
     "wheat_full_at": "2026-12-24T03:55:25+00:00",
-    "wheat_try_at": "2026-12-24T03:55:25+00:00",
+    "wheat_try_at": "2026-12-24T19:53:20+00:00",
     "wheat_turn": 3
   },
   "silver": {
