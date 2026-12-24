@@ -8,7 +8,7 @@
     ]
   },
   "platinum": {
-    "move_alert_for": "2026-12-23",
+    "move_alert_for": "2026-12-24",
     "signal": "BUY",
     "weekly": [
       2026,
@@ -27,13 +27,13 @@
         "key": "STRONG_BUY"
       }
     },
-    "wheat_busy_at": "2026-12-24T05:21:27+00:00",
+    "wheat_busy_at": "2026-12-24T06:01:05+00:00",
     "wheat_full_at": "2026-12-24T03:55:25+00:00",
     "wheat_try_at": "2026-12-24T03:55:25+00:00",
-    "wheat_turn": 1
+    "wheat_turn": 3
   },
   "silver": {
-    "move_alert_for": "2026-12-23",
+    "move_alert_for": "2026-12-24",
     "signal": "STRONG_BUY",
     "weekly": [
       2026,
