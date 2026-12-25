@@ -28656,65 +28656,148 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-24,Rajasthan,Kota,Kota APMC,Local,Local,2875.0,2875.0,2875.0
 2026-12-25,Assam,Kamrup,Fancy Bazaar APMC,Wheat Atta,FAQ,6600.0,9200.0,7600.0
 2026-12-25,Gujarat,Amreli,APMC Bagasara,Lokwan Gujrat,Grade Range-3,2500.0,2850.0,2675.0
+2026-12-25,Gujarat,Bhavnagar,Bhavnagar APMC,Local,FAQ,2660.0,2660.0,2660.0
+2026-12-25,Gujarat,Botad,Botad APMC,Local,Local,2650.0,3405.0,3050.0
 2026-12-25,Gujarat,Surendranagar,Chotila APMC,Local,FAQ,2750.0,3250.0,3000.0
 2026-12-25,Gujarat,Banaskanth,Deesa APMC,Other,FAQ,2600.0,2850.0,2800.0
 2026-12-25,Gujarat,Banaskanth,Deesa(Bhildi) APMC,Other,FAQ,2800.0,2830.0,2825.0
+2026-12-25,Gujarat,Gandhinagar,Dehgam APMC,Other,FAQ,2715.0,2825.0,2770.0
+2026-12-25,Gujarat,Gandhinagar,Dehgam(Rekhiyal) APMC,Other,FAQ,2675.0,2750.0,2712.0
 2026-12-25,Gujarat,Jamnagar,Dhrol APMC,Other,Local,2025.0,3230.0,2630.0
+2026-12-25,Gujarat,Patan,Harij APMC,Other,Local,2800.0,3045.0,2920.0
 2026-12-25,Gujarat,Rajkot,JASDAN APMC,2189 No. 2,FAQ,2500.0,3395.0,2750.0
+2026-12-25,Gujarat,Jamnagar,Jam Jodhpur APMC,Other,Local,2615.0,3090.0,2800.0
+2026-12-25,Gujarat,Devbhumi Dwarka,Jam Khambalia APMC,Other,Local,2600.0,2890.0,2750.0
+2026-12-25,Gujarat,Mehsana,Kadi APMC,Other,FAQ,2600.0,3045.0,2900.0
+2026-12-25,Gujarat,Jamnagar,Kalawad APMC,Other,Local,2585.0,2715.0,2645.0
+2026-12-25,Gujarat,Bhavnagar,Mahuva(Station Road) APMC,Kalyan,FAQ,2035.0,3405.0,2720.0
+2026-12-25,Gujarat,Mehsana,Mehsana APMC,Local,Local,2750.0,3075.0,3000.0
+2026-12-25,Gujarat,Mehsana,Mehsana(Jornang) APMC,Other,Local,2760.0,2835.0,2800.0
 2026-12-25,Gujarat,Morbi,Morbi APMC,Other,FAQ,2885.0,3235.0,3060.0
 2026-12-25,Gujarat,Panchmahals,Morva Hafad APMC,Deshi,Local,2400.0,2600.0,2500.0
 2026-12-25,Gujarat,Banaskanth,Palanpur APMC,Deshi,Local,2965.0,2965.0,2965.0
 2026-12-25,Gujarat,Patan,Patan APMC,Other,FAQ,2775.0,3110.0,2950.0
+2026-12-25,Gujarat,Porbandar,Porbandar APMC,Deshi,FAQ,2625.0,2650.0,2635.0
 2026-12-25,Gujarat,Rajkot,Rajkot APMC,Lokwan,FAQ,2735.0,3320.0,3035.0
 2026-12-25,Gujarat,Rajkot,Rajkot APMC,Sharbati,FAQ,2780.0,3635.0,3095.0
 2026-12-25,Gujarat,Patan,Siddhpur APMC,Hybrid,FAQ,2750.0,3220.0,2985.0
 2026-12-25,Gujarat,Bhavnagar,Taleja APMC,Kalyan,FAQ,2465.0,3175.0,2820.0
+2026-12-25,Gujarat,Banaskanth,Thara APMC,Other,FAQ,2800.0,3100.0,2950.0
+2026-12-25,Gujarat,Amreli,The Agricultural Produce Market Committee-Amreli,Lokwan,FAQ,2750.0,3150.0,3025.0
+2026-12-25,Gujarat,Amreli,The Agricultural Produce Market Committee-Amreli,Rajasthan Tukdi,FAQ,2450.0,3400.0,2950.0
 2026-12-25,Gujarat,Rajkot,Upleta APMC,Local,Local,2750.0,3050.0,3000.0
 2026-12-25,Gujarat,Morbi,Vankaner APMC,Lokwan,FAQ,2550.0,3050.0,2850.0
+2026-12-25,Gujarat,Junagarh,Visavadar APMC,Lokwan Gujrat,FAQ,2405.0,3005.0,2705.0
 2026-12-25,Gujarat,Mehsana,Visnagar APMC,Other,Local,2700.0,3195.0,2947.0
-2026-12-25,Madhya Pradesh,Ratlam,A lot APMC,Wheat,FAQ,2465.0,2500.0,2500.0
-2026-12-25,Madhya Pradesh,Maihar,Amarpatan APMC,Mill Quality,FAQ,2575.0,2575.0,2575.0
+2026-12-25,Madhya Pradesh,Ratlam,A lot APMC,Wheat,FAQ,2432.0,2500.0,2500.0
+2026-12-25,Madhya Pradesh,Bhind,Alampur APMC,Mill Quality,Non-FAQ,2625.0,2625.0,2625.0
+2026-12-25,Madhya Pradesh,Bhind,Alampur APMC,Wheat,Non-FAQ,2600.0,2610.0,2610.0
+2026-12-25,Madhya Pradesh,Maihar,Amarpatan APMC,Mill Quality,FAQ,2575.0,2580.0,2580.0
+2026-12-25,Madhya Pradesh,Rewa,Baikunthpur APMC,Mill Quality,Non-FAQ,2580.0,2608.0,2608.0
 2026-12-25,Madhya Pradesh,Rewa,Baikunthpur APMC,Wheat,FAQ,2580.0,2605.0,2600.0
+2026-12-25,Madhya Pradesh,Rewa,Baikunthpur APMC,Wheat,Non-FAQ,2580.0,2625.0,2600.0
 2026-12-25,Madhya Pradesh,Sagar,Banda APMC,Wheat,Non-FAQ,2600.0,2600.0,2600.0
 2026-12-25,Madhya Pradesh,Shivpuri,Barad APMC,Wheat,FAQ,2645.0,2645.0,2645.0
+2026-12-25,Madhya Pradesh,Shehdol,Beohari APMC,Mill Quality,FAQ,2535.0,2535.0,2535.0
+2026-12-25,Madhya Pradesh,Mandsaur,Bhanpura APMC,Mill Quality,Non-FAQ,2700.0,2700.0,2700.0
+2026-12-25,Madhya Pradesh,Khargone,Bhikangaon APMC,Wheat,FAQ,2901.0,2951.0,2951.0
+2026-12-25,Madhya Pradesh,Bhind,Bhind APMC,Wheat,FAQ,2651.0,2671.0,2671.0
+2026-12-25,Madhya Pradesh,Rajgarh,Biaora APMC,Wheat,FAQ,2690.0,2705.0,2700.0
 2026-12-25,Madhya Pradesh,Chhatarpur,Bijawar APMC,Mill Quality,FAQ,2560.0,2602.0,2602.0
-2026-12-25,Madhya Pradesh,Rewa,Chaakghat APMC,Wheat,FAQ,2600.0,2600.0,2600.0
-2026-12-25,Madhya Pradesh,Dewas,Dewas APMC,Wheat,Non-FAQ,2535.0,2556.0,2556.0
-2026-12-25,Madhya Pradesh,Dhar,Dhar APMC,Wheat,FAQ,2700.0,2700.0,2700.0
+2026-12-25,Madhya Pradesh,Rewa,Chaakghat APMC,Wheat,FAQ,2600.0,2617.0,2617.0
+2026-12-25,Madhya Pradesh,Rajgarh,Chhapiheda APMC,Wheat,FAQ,2710.0,2830.0,2830.0
+2026-12-25,Madhya Pradesh,Chhatarpur,Chhatarpur APMC,Wheat,Non-FAQ,2580.0,2590.0,2590.0
+2026-12-25,Madhya Pradesh,Gwalior,Dabra APMC,Wheat,FAQ,2711.0,2735.0,2735.0
+2026-12-25,Madhya Pradesh,Dewas,Dewas APMC,Wheat,Non-FAQ,2535.0,2560.0,2560.0
+2026-12-25,Madhya Pradesh,Dewas,Dewas APMC,Wheat,FAQ,2550.0,2700.0,2600.0
+2026-12-25,Madhya Pradesh,Dhar,Dhar APMC,Wheat,FAQ,2675.0,2711.0,2711.0
 2026-12-25,Madhya Pradesh,Dindori,Dindori APMC,Mill Quality,Non-FAQ,2500.0,2500.0,2500.0
-2026-12-25,Madhya Pradesh,Dhar,Gandhwani APMC,Wheat,FAQ,2760.0,2800.0,2800.0
-2026-12-25,Madhya Pradesh,Indore,Gautampura APMC,Wheat,Non-FAQ,2436.0,2436.0,2436.0
-2026-12-25,Madhya Pradesh,Indore,Gautampura APMC,Wheat,FAQ,2700.0,2911.0,2911.0
+2026-12-25,Madhya Pradesh,Dhar,Gandhwani APMC,Wheat,FAQ,2760.0,2850.0,2850.0
+2026-12-25,Madhya Pradesh,Indore,Gautampura APMC,Wheat,Non-FAQ,2436.0,2517.0,2517.0
+2026-12-25,Madhya Pradesh,Indore,Gautampura APMC,Wheat,FAQ,2640.0,3151.0,2700.0
+2026-12-25,Madhya Pradesh,Dewas,Haatpipliya APMC,Wheat,Non-FAQ,2500.0,2500.0,2500.0
 2026-12-25,Madhya Pradesh,Mauganj,Hanumana APMC,Mill Quality,FAQ,2500.0,2600.0,2560.0
-2026-12-25,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,1990.0,3460.0,3460.0
-2026-12-25,Madhya Pradesh,Katni,Katni APMC,Mill Quality,Non-FAQ,2550.0,2575.0,2575.0
+2026-12-25,Madhya Pradesh,Harda,Harda APMC,Mill Quality,FAQ,1980.0,1980.0,1980.0
+2026-12-25,Madhya Pradesh,Khandwa,Harsood APMC,Wheat,FAQ,2729.0,2758.0,2758.0
+2026-12-25,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,1990.0,3460.0,2700.0
+2026-12-25,Madhya Pradesh,Alirajpur,Jobat APMC,Wheat,FAQ,2750.0,2750.0,2750.0
+2026-12-25,Madhya Pradesh,Morena,Kailaras APMC,Wheat,FAQ,2674.0,2674.0,2674.0
+2026-12-25,Madhya Pradesh,Shivpuri,Karera APMC,Wheat,FAQ,2450.0,2520.0,2520.0
+2026-12-25,Madhya Pradesh,Khargone,Karhi APMC,Wheat,FAQ,2700.0,2700.0,2700.0
+2026-12-25,Madhya Pradesh,Khargone,Kasrawad APMC,Wheat Mix,Non-FAQ,2850.0,2850.0,2850.0
+2026-12-25,Madhya Pradesh,Katni,Katni APMC,Mill Quality,Non-FAQ,2550.0,2680.0,2560.0
+2026-12-25,Madhya Pradesh,Katni,Katni APMC,Mill Quality,FAQ,2500.0,2515.0,2500.0
 2026-12-25,Madhya Pradesh,Katni,Katni APMC,Wheat,FAQ,2550.0,2550.0,2550.0
-2026-12-25,Madhya Pradesh,Khandwa,Khandwa APMC,Mill Quality,FAQ,2773.0,2773.0,2773.0
-2026-12-25,Madhya Pradesh,Mandla,Krishi Upaj Mandi Samiti Bichhiya,Wheat,Non-FAQ,2510.0,2520.0,2520.0
-2026-12-25,Madhya Pradesh,Dhar,Kukshi APMC,Wheat,FAQ,2600.0,2775.0,2775.0
-2026-12-25,Madhya Pradesh,Bhind,Lahar APMC,Wheat,FAQ,2570.0,2570.0,2570.0
-2026-12-25,Madhya Pradesh,Mandla,Mandla APMC,Mill Quality,Non-FAQ,2200.0,2200.0,2200.0
-2026-12-25,Madhya Pradesh,Morena,Morena APMC,Wheat,Non-FAQ,2723.0,2723.0,2723.0
-2026-12-25,Madhya Pradesh,Khandwa,Mundi APMC,Wheat,FAQ,2750.0,2750.0,2750.0
-2026-12-25,Madhya Pradesh,Rajgarh,Pachaur APMC,Wheat,Non-FAQ,2661.0,2700.0,2700.0
+2026-12-25,Madhya Pradesh,Sagar,Kesli APMC,Wheat,FAQ,2310.0,2450.0,2450.0
+2026-12-25,Madhya Pradesh,Khandwa,Khandwa APMC,Mill Quality,FAQ,2773.0,2784.0,2773.0
+2026-12-25,Madhya Pradesh,Khargone,Khargone APMC,Wheat,FAQ,2700.0,3010.0,3010.0
+2026-12-25,Madhya Pradesh,Rajgarh,Khilchipur APMC,Mill Quality,FAQ,2705.0,2720.0,2720.0
+2026-12-25,Madhya Pradesh,Mandla,Krishi Upaj Mandi Samiti Bichhiya,Wheat,Non-FAQ,2510.0,2525.0,2525.0
+2026-12-25,Madhya Pradesh,Dhar,Kukshi APMC,Wheat,FAQ,2550.0,2775.0,2600.0
+2026-12-25,Madhya Pradesh,Bhind,Lahar APMC,Wheat,FAQ,2450.0,2670.0,2660.0
+2026-12-25,Madhya Pradesh,Gwalior,Lashkar APMC,Wheat,FAQ,2725.0,2755.0,2755.0
+2026-12-25,Madhya Pradesh,Chhatarpur,LavKush Nagar(Laundi) APMC,Mill Quality,Non-FAQ,2650.0,2650.0,2650.0
+2026-12-25,Madhya Pradesh,Chhatarpur,LavKush Nagar(Laundi) APMC,Mill Quality,FAQ,2610.0,2650.0,2650.0
+2026-12-25,Madhya Pradesh,Dhar,Manawar APMC,Wheat,FAQ,2825.0,2825.0,2825.0
+2026-12-25,Madhya Pradesh,Mandla,Mandla APMC,Mill Quality,Non-FAQ,2200.0,2400.0,2400.0
+2026-12-25,Madhya Pradesh,Morena,Morena APMC,Wheat,Non-FAQ,2707.0,2723.0,2723.0
+2026-12-25,Madhya Pradesh,Bhind,Mow APMC,Wheat,Non-FAQ,2440.0,2550.0,2550.0
+2026-12-25,Madhya Pradesh,Khandwa,Mundi APMC,Wheat,FAQ,2725.0,2800.0,2800.0
+2026-12-25,Madhya Pradesh,Narsinghpur,Narsinghpur APMC,Mill Quality,FAQ,2611.0,2611.0,2611.0
+2026-12-25,Madhya Pradesh,Niwadi,Niwadi APMC,Mill Quality,Non-FAQ,2600.0,2706.0,2600.0
+2026-12-25,Madhya Pradesh,Raisen,Obedullaganj APMC,Local,FAQ,2500.0,2500.0,2500.0
+2026-12-25,Madhya Pradesh,Rajgarh,Pachaur APMC,Mill Quality,FAQ,2700.0,2700.0,2700.0
+2026-12-25,Madhya Pradesh,Rajgarh,Pachaur APMC,Wheat,Non-FAQ,2661.0,2800.0,2700.0
+2026-12-25,Madhya Pradesh,Rajgarh,Pachaur APMC,Wheat,FAQ,2700.0,2710.0,2700.0
+2026-12-25,Madhya Pradesh,Tikamgarh,Palera APMC,Mill Quality,Non-FAQ,2638.0,2638.0,2638.0
 2026-12-25,Madhya Pradesh,Mandsaur,Piplya APMC,Wheat,Non-FAQ,2650.0,2688.0,2688.0
+2026-12-25,Madhya Pradesh,Maihar,Ramnagar APMC,Mill Quality,Non-FAQ,2490.0,2510.0,2510.0
+2026-12-25,Madhya Pradesh,Morena,Sabalgarh APMC,Mill Quality,Non-FAQ,2688.0,2688.0,2688.0
+2026-12-25,Madhya Pradesh,Sagar,Sagar APMC,Wheat,FAQ,2390.0,2450.0,2410.0
 2026-12-25,Madhya Pradesh,Rajgarh,Sarangpur APMC,Mill Quality,FAQ,2650.0,2750.0,2750.0
+2026-12-25,Madhya Pradesh,Satna,Satna APMC,Wheat,FAQ,2600.0,2700.0,2700.0
+2026-12-25,Madhya Pradesh,Satna,Satna APMC,Wheat,Non-FAQ,2603.0,2613.0,2613.0
 2026-12-25,Madhya Pradesh,Khargone,Segaon APMC,Wheat,FAQ,2900.0,2900.0,2900.0
-2026-12-25,Madhya Pradesh,Jabalpur,Sehora APMC,Mill Quality,FAQ,2680.0,2680.0,2680.0
+2026-12-25,Madhya Pradesh,Jabalpur,Sehora APMC,Mill Quality,FAQ,2600.0,2680.0,2680.0
 2026-12-25,Madhya Pradesh,Narmadapuram,Semriharchand APMC,Mill Quality,FAQ,2450.0,2510.0,2510.0
-2026-12-25,Madhya Pradesh,Vidisha,Shamshabad APMC,Mill Quality,FAQ,2560.0,2575.0,2575.0
-2026-12-25,Madhya Pradesh,Sidhi,Sidhi APMC,Mill Quality,Non-FAQ,2410.0,2469.0,2469.0
+2026-12-25,Madhya Pradesh,Seoni,Seoni APMC,Wheat,Non-FAQ,2600.0,2600.0,2600.0
+2026-12-25,Madhya Pradesh,Datia,Sevda APMC,Mill Quality,FAQ,2550.0,2620.0,2605.0
+2026-12-25,Madhya Pradesh,Sagar,Shahagarh APMC,Wheat,FAQ,2400.0,2410.0,2400.0
+2026-12-25,Madhya Pradesh,Shehdol,Shahdol APMC,Wheat,Non-FAQ,2500.0,2500.0,2500.0
+2026-12-25,Madhya Pradesh,Vidisha,Shamshabad APMC,Mill Quality,FAQ,2560.0,2575.0,2570.0
+2026-12-25,Madhya Pradesh,Sidhi,Sidhi APMC,Mill Quality,Non-FAQ,2410.0,2469.0,2450.0
 2026-12-25,Madhya Pradesh,Sidhi,Sidhi APMC,Wheat,Non-FAQ,2450.0,2450.0,2450.0
 2026-12-25,Madhya Pradesh,Singroli,Singroli APMC,Wheat,Non-FAQ,2400.0,2400.0,2400.0
+2026-12-25,Madhya Pradesh,Ujjain,Ujjain APMC,Wheat,FAQ,2500.0,2500.0,2500.0
+2026-12-25,Madhya Pradesh,Umariya,Umariya APMC,Wheat,Non-FAQ,2600.0,2650.0,2650.0
+2026-12-25,Madhya Pradesh,Umariya,Umariya APMC,Wheat,FAQ,2450.0,2480.0,2480.0
+2026-12-25,Madhya Pradesh,Balaghat,Varaseoni APMC,Wheat,Non-FAQ,2200.0,2200.0,2200.0
+2026-12-25,Madhya Pradesh,Sheopur,Vijaypur APMC,Wheat,Non-FAQ,2650.0,2650.0,2650.0
 2026-12-25,Maharashtra,Akola,APMC Akola,Other,FAQ,2765.0,3050.0,2800.0
 2026-12-25,Maharashtra,Akola,APMC Akola,Sharbati,FAQ,3200.0,4150.0,3850.0
+2026-12-25,Maharashtra,Solapur,APMC Dudhani,Maharashtra 2189,FAQ,2800.0,2800.0,2800.0
 2026-12-25,Maharashtra,Ahilyanagar,APMC Karjat,Other,FAQ,2800.0,3000.0,2900.0
+2026-12-25,Maharashtra,Solapur,APMC Karmala,Other,FAQ,2700.0,2700.0,2700.0
 2026-12-25,Maharashtra,Mumbai,APMC Mumbai,Other,FAQ,3000.0,5500.0,4250.0
+2026-12-25,Maharashtra,Chattrapati Sambhajinagar,APMC Paithan,Bansi,FAQ,2820.0,3300.0,2890.0
+2026-12-25,Maharashtra,Nagpur,APMC Savner,Other,FAQ,2700.0,3000.0,2900.0
+2026-12-25,Maharashtra,Solapur,APMC Solapur,Sharbati,FAQ,2880.0,4845.0,3765.0
+2026-12-25,Maharashtra,Buldhana,Jalgaon Jamod(Aasalgaon),Maharashtra 2189,FAQ,2650.0,2950.0,2750.0
+2026-12-25,Maharashtra,Ahilyanagar,"Omchatinya Multi State Agro Purpose Co-Op Society, Dist Ahilyanagar",Other,Local,2900.0,3200.0,2900.0
+2026-12-25,Maharashtra,Ahilyanagar,Rahuri(Vambori),Other,FAQ,3600.0,3600.0,3600.0
 2026-12-25,Rajasthan,Baran,Anta APMC,Other,Local,2675.0,2751.0,2713.0
+2026-12-25,Rajasthan,Baran,Atru APMC,Other,Local,2680.0,2790.0,2735.0
+2026-12-25,Rajasthan,Baran,Baran APMC,Other,Local,2631.0,2991.0,2815.0
 2026-12-25,Rajasthan,Jaipur,Bassi APMC,Other,Local,2750.0,2750.0,2750.0
+2026-12-25,Rajasthan,Bundi,Bundi APMC,Other,FAQ,2700.0,2891.0,2796.0
+2026-12-25,Rajasthan,Bundi,Dei APMC,Other,Local,2711.0,2769.0,2769.0
+2026-12-25,Rajasthan,Kota,Itawa APMC,Other,Local,2685.0,2961.0,2823.0
 2026-12-25,Rajasthan,Ganganagar,Kesarisinghpur APMC,Other,Non-FAQ,2559.0,2559.0,2559.0
+2026-12-25,Rajasthan,Jhalawar,Khanpur APMC,Other,FAQ,2450.0,2950.0,2715.0
 2026-12-25,Rajasthan,Tonk,Malpura APMC,Other,FAQ,2690.0,2712.0,2700.0
 2026-12-25,Rajasthan,Dausa,Mandawar APMC,Other,FAQ,2650.0,2750.0,2678.0
+2026-12-25,Rajasthan,Jhalawar,Manohararthana APMC,Wheat,Non-FAQ,2680.0,2790.0,2735.0
+2026-12-25,Rajasthan,Baran,Samraniyan APMC,Other,Local,2651.0,2876.0,2763.0
 2026-12-25,Uttar Pradesh,Badaun,Babrala APMC,Dara,Local,2580.0,2600.0,2590.0
 2026-12-25,Uttar Pradesh,Hardoi,Hardoi APMC,Dara,FAQ,2450.0,2500.0,2488.23
 2026-12-25,Uttar Pradesh,Mathura,Kosikalan APMC,Dara,FAQ,2500.0,2660.0,2600.0
@@ -28726,5 +28809,7 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-25,Uttar Pradesh,Siddharth Nagar,Shohratgarh APMC,Dara,FAQ,2600.0,2600.0,2600.0
 2026-12-25,Uttar Pradesh,Balrampur,Utraula APMC,Wheat-Organic,FAQ,2600.0,2600.0,2600.0
 2026-12-25,Uttarakhand,Haridwar,Lakshar APMC,Other,Local,2585.0,2595.0,2590.0
+2026-12-25,West Bengal,Paschim Bardhaman,Asansol APMC,Kalyan,FAQ,2630.0,28650.0,2750.0
 2026-12-25,West Bengal,Bankura,Bishnupur(Bankura) APMC,Sonalika,FAQ,2585.0,2800.0,2700.0
+2026-12-25,West Bengal,Paschim Bardhaman,Durgapur APMC,Kalyan,FAQ,2635.0,2850.0,2700.0
 2026-12-25,West Bengal,Bankura,Khatra APMC,Sonalika,FAQ,2585.0,2800.0,2700.0
