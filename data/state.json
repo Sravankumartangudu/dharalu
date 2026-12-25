@@ -30,8 +30,8 @@
       }
     },
     "wheat_busy_at": "2026-12-24T08:11:03+00:00",
-    "wheat_full_at": "2026-12-24T03:55:25+00:00",
-    "wheat_try_at": "2026-12-24T19:53:20+00:00",
+    "wheat_full_at": "2026-12-25T01:47:22+00:00",
+    "wheat_try_at": "2026-12-25T01:47:21+00:00",
     "wheat_turn": 3
   },
   "silver": {
@@ -43,8 +43,8 @@
     ]
   },
   "wheat": {
-    "move_alert_for": "2026-12-23",
-    "signal": "STRONG_SELL",
+    "move_alert_for": "2026-12-24",
+    "signal": "SELL",
     "weekly": [
       2026,
       52

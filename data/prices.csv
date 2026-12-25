@@ -25426,7 +25426,7 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-08,West Bengal,Murshidabad,Jangipur APMC,Deshi,FAQ,2625.0,2725.0,2675.0
 2026-12-08,West Bengal,Nadia,Karimpur APMC,Other,Grade Range-1,2500.0,2700.0,2600.0
 2026-12-08,West Bengal,Bankura,Khatra APMC,Sonalika,FAQ,2585.0,2700.0,2600.0
-2026-12-09,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,2191.0,3585.0,2805.0
+2026-12-09,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,2191.0,3585.0,2850.0
 2026-12-09,Madhya Pradesh,Jabalpur,Jabalpur APMC,Local,FAQ,2741.0,2741.0,2741.0
 2026-12-09,Madhya Pradesh,Jabalpur,Jabalpur APMC,Mill Quality,FAQ,2568.0,2568.0,2568.0
 2026-12-09,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,FAQ,2494.0,3050.0,2671.0
@@ -28392,7 +28392,7 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-23,Madhya Pradesh,Sehore,Ichhawar APMC,Wheat,FAQ,2611.0,3350.0,3000.0
 2026-12-23,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,2500.0,3341.0,2975.0
 2026-12-23,Madhya Pradesh,Narmadapuram,Itarsi APMC,Wheat,FAQ,2500.0,2760.0,2690.0
-2026-12-23,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,FAQ,2446.0,2852.0,2761.0
+2026-12-23,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,FAQ,2445.0,2852.0,2746.0
 2026-12-23,Madhya Pradesh,Ratlam,Jaora APMC,Wheat,FAQ,2580.0,3660.0,2841.0
 2026-12-23,Madhya Pradesh,Tikamgarh,Jatara APMC,Mill Quality,Non-FAQ,2509.0,2550.0,2550.0
 2026-12-23,Madhya Pradesh,Sehore,Jawar APMC,Wheat,FAQ,25.0,2960.0,2650.0
@@ -28649,3 +28649,8 @@ date,state,district,market,variety,grade,min,max,modal
 2026-12-23,West Bengal,Nadia,Karimpur APMC,Other,Grade Range-1,2700.0,2800.0,2750.0
 2026-12-23,West Bengal,Bankura,Khatra APMC,Sonalika,FAQ,2585.0,2750.0,2700.0
 2026-12-24,Madhya Pradesh,Maihar,Amarpatan APMC,Mill Quality,FAQ,2558.0,2565.0,2565.0
+2026-12-24,Madhya Pradesh,Indore,Indore APMC,Malwa Shakti,Non-FAQ,2750.0,2750.0,2750.0
+2026-12-24,Madhya Pradesh,Indore,Indore APMC,Wheat,FAQ,1505.0,3466.0,2800.0
+2026-12-24,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,FAQ,2382.0,2852.0,2711.0
+2026-12-24,Madhya Pradesh,Jabalpur,Jabalpur APMC,Wheat,Non-FAQ,2500.0,2500.0,2500.0
+2026-12-24,Rajasthan,Kota,Kota APMC,Local,Local,2875.0,2875.0,2875.0
