@@ -28,9 +28,9 @@
       }
     },
     "wheat_busy_at": "2026-12-30T20:01:20+00:00",
-    "wheat_full_at": "2026-12-30T18:52:52+00:00",
-    "wheat_try_at": "2026-12-30T18:49:29+00:00",
-    "wheat_turn": 1
+    "wheat_full_at": "2026-12-31T02:51:30+00:00",
+    "wheat_try_at": "2026-12-31T02:51:29+00:00",
+    "wheat_turn": 2
   },
   "silver": {
     "move_alert_for": "2026-12-29",
